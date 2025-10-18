@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sancreek&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+
+<header class="topo">
+    <img class="logo" src="./img/logo-nv.png" alt="Logo do Site">
+
+    <nav class="menu-horizontal">
+        <span>Home</span>
+        <span>Sobre</span>
+        <span>Produtos</span>
+        <span>Contato</span>
+    </nav>
+
+    <div class="dropdown menu-top-right">
+        <button class="button-nav" id="btnMenu">Opções</button>
+        <div class="dropdown-conteudo" id="Menu">
+            <a href="#">Youtube</a>
+            <a href="#">Google</a>
+            <a href="#">Facebook</a>
+        </div>
+    </div>
+</header>
+
+
+    <h1 class="titulo">PLINIO'S BARBER</h1>
+    <h3>Cidade: Barueri / Zona Oeste</h3>
+
+    <section>
+        <div class="card">
+            <img src="./img/corte-caesar.jpg" alt="Imagem do Card">
+            <h2>Corte Caesar</h2>
+            <p>Corte curto com franja reta e laterais curtas.</p>
+        </div>
+
+        <div class="card">
+            <img src="./img/corte-fade.jpg" alt="Imagem do Card">
+            <h2>Corte Fade</h2>
+            <p>Desvanecimento gradual nas laterais.</p>
+        </div>
+
+        <div class="card">
+            <img src="./img/corte-haircut.jpg" alt="Imagem do Card">
+            <h2>Corte Haircut</h2>
+            <p>Estilo de corte de cabelo, curto ou longo.</p>
+        </div>
+    </section>
+
+    <section class="section-info">
+        <div class="info">
+            <h2><i class="fab fa-whatsapp"></i> 11 94260-5159</h2>
+            <h4>Contate-nos</h4>
+        </div>
+        <div class="info">
+            <h2><i class="fas fa-map-marker-alt"></i> Endereço</h2>
+            <h4>Av Batatais 167, Barueri</h4>
+        </div>
+        <div class="info">
+            <h2><i class="fas fa-clock"></i> Horário</h2>
+            <h4>Seg a Sáb: 09h às 19h</h4>
+        </div>
+    </section>  
+    <form action="">
+        <h1>Entre em contato</h1>
+
+        <input class="input-form" type="text" placeholder="Nome" required>
+        <input class="input-form" type="tel" placeholder="Telefone" required>
+        <input class="input-form" type="email" placeholder="Email" required>
+        <textarea class="input-form" placeholder="Dúvida"></textarea>
+
+        <button class="button-form" onclick="alert('Formulário enviado com sucesso!')" type="submit">Enviar</button>
+    </form>
+
+    <footer>
+        Trabalho JavaScript - PLINIO'S BARBER
+    </footer>
+
+    <script src="./senai.js"></script>
+</body>
+</html>
